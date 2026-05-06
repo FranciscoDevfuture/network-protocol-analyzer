@@ -25,8 +25,10 @@ python main.py
 ```
 
 ## 📷 Demonstração
+PRINTS DA APLICAÇÃO
 
-(Adicione um print da aplicação aqui)
+<img width="491" height="424" alt="image" src="https://github.com/user-attachments/assets/f98f9adb-f4f4-4b55-8bdf-12b8c7581514" />
+<img width="496" height="420" alt="image" src="https://github.com/user-attachments/assets/fe804e30-a760-4438-b633-6e20e8000f54" />
 
 ## 📈 Melhorias futuras
 
